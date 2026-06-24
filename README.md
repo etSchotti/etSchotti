@@ -1,4 +1,8 @@
-## Hi there 👋
+## Henlo world👋
+
+I am teh Schotti. I work as an IT project manager and together with my colleague Dan, we maintain the business applications at farmsaat AG.
+I am currently introducing myself into the world of developping in order to up our api game. 
+Right now, there´s still a lot of fog of war to unveil, so it´s all pretty much for science atm ;D
 
 <!--
 **etSchotti/etSchotti** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
